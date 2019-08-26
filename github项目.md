@@ -5,7 +5,7 @@
 * [reveal.js](https://github.com/hakimel/reveal.js#online-editor) `快速创建精美PPT的web框架,推荐在线编辑网站` https://slides.com
 * [adaptive.js](https://github.com/finance-sh/adaptive) `rem方式的h5自适应方案`
 * [navicat-keygen](https://github.com/DoubleLabyrinth/navicat-keygen) `Navicat注册`
-* [@pika/web](https://github.com/pikapkg/web) `webpack可替代方案，不需要打包资源，es6模块会生成单独的js`
+* [@pika/web](https://github.com/pikapkg/web) `webpack可替代方案，不需要打包资源，仅仅支持es6模块生成单独的js`
 ### 🎃 学习类
 * [awesome-mysql-cn](https://github.com/jobbole/awesome-mysql-cn) `MySQL 资源大全中文版`
 * [learnVue](https://github.com/answershuto/learnVue) :octocat:`Vue.js 源码解析`

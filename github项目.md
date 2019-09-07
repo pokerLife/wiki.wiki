@@ -1,4 +1,4 @@
-### 🗡 工具类
+### 🗡 开发工具
 ***
 * [mybatis-generator-gui](https://github.com/zouzg/mybatis-generator-gui) `mybatis-generator-gui是基于mybatis generator开发一款界面工具。`
 * [Day.js](https://github.com/iamkun/dayjs) `Day.js 是一个轻量的处理时间和日期的 JavaScript 库，和 Moment.js 的 API 设计保持完全一样.`
@@ -6,6 +6,9 @@
 * [adaptive.js](https://github.com/finance-sh/adaptive) `rem方式的h5自适应方案`
 * [navicat-keygen](https://github.com/DoubleLabyrinth/navicat-keygen) `Navicat注册`
 * [@pika/web](https://github.com/pikapkg/web) `webpack可替代方案，不需要打包资源，仅仅支持es6模块生成单独的js`
+### 🎲 自动化工具
+* [腾讯蓝鲸CI](https://github.com/Tencent/bk-ci) `蓝鲸持续集成平台（代号蓝盾）是一个开源的持续集成和持续交付系统，目前服务于腾讯10000+开发人员，现已成为公司指定的CI平台。`
+***
 ### 🎃 学习类
 * [awesome-mysql-cn](https://github.com/jobbole/awesome-mysql-cn) `MySQL 资源大全中文版`
 * [learnVue](https://github.com/answershuto/learnVue) :octocat:`Vue.js 源码解析`

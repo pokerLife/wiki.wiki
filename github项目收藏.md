@@ -13,6 +13,7 @@
 * [awesome-mysql-cn](https://github.com/jobbole/awesome-mysql-cn) `MySQL 资源大全中文版`
 * [learnVue](https://github.com/answershuto/learnVue) :octocat:`Vue.js 源码解析`
 * [tech-interview-handbook](https://github.com/yangshun/tech-interview-handbook?utm_source=gold_browser_extension) `Tech Interview Handbook 技术面试手册 ⭐️ 34939`
+* [freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp?utm_source=gold_browser_extension) `freeCodeCamp.org is a friendly community where you can learn to code for free. 编程学习社区`
 ***
 ### 🍔 框架类
 * [yapi](https://github.com/YMFE/yapi?utm_source=gold_browser_extension)`YApi 是一个可本地部署的、打通前后端及QA的、可视化的接口管理平台` https://hellosean1025.github.io/yapi

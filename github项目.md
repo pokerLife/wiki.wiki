@@ -18,5 +18,6 @@
 * [cube.js](https://github.com/cube-js/cube.js) `Cube.js 是一个用于构建分析 web 应用程序的开源框架`
 * [lugia](https://github.com/lugia-ysstech/lugia) `Lugia产品包括一套标准的前端组件库、一套统一的模型管理框架、一套完整的工程构建工具链，以及一套高效并且开箱即用的前端可视化开发工具。`
 ***
-### 😄 其他类
+### 😄 共享资源
 ***
+* [免费的编程中文书籍索引](https://github.com/justjavac/free-programming-books-zh_CN#web)

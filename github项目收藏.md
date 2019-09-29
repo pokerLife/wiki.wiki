@@ -15,6 +15,7 @@
 * [tech-interview-handbook](https://github.com/yangshun/tech-interview-handbook?utm_source=gold_browser_extension) `Tech Interview Handbook 技术面试手册 ⭐️ 34939`
 * [freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp?utm_source=gold_browser_extension) `freeCodeCamp.org is a friendly community where you can learn to code for free. 编程学习社区`
 * [sec-chart](https://github.com/SecWiki/sec-chart) `安全思维导图集合`
+* [33-js-concepts](https://github.com/stephentian/33-js-concepts?utm_source=gold_browser_extension) `每个 JavaScript 工程师都应懂的33个概念 @leonardomso`
 ***
 ### 🍔 框架类
 * [yapi](https://github.com/YMFE/yapi?utm_source=gold_browser_extension)`YApi 是一个可本地部署的、打通前后端及QA的、可视化的接口管理平台` https://hellosean1025.github.io/yapi

@@ -9,6 +9,10 @@
 ### 🎲 自动化工具
 * [腾讯蓝鲸CI](https://github.com/Tencent/bk-ci) `蓝鲸持续集成平台（代号蓝盾）是一个开源的持续集成和持续交付系统，目前服务于腾讯10000+开发人员，现已成为公司指定的CI平台。`
 ***
+### 🐤 文档插件
+* [highlight.js](https://github.com/highlightjs/highlight.js) `Javascript syntax highlighter`
+* [PrismJS](https://github.com/PrismJS/prism) `Lightweight, robust, elegant syntax highlighting.`
+***
 ### 🎃 学习类
 * [awesome-mysql-cn](https://github.com/jobbole/awesome-mysql-cn) `MySQL 资源大全中文版`
 * [learnVue](https://github.com/answershuto/learnVue) :octocat:`Vue.js 源码解析`

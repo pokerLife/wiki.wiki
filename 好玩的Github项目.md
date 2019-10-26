@@ -28,6 +28,7 @@
 ***
 ### 🦀 丧心病狂
 * [Dress](https://github.com/komeiji-satori/Dress) `Github镇站之宝，交友、女装大佬`
+* [cxk-ball](https://github.com/kasuganosoras/cxk-ball) `Javascript 实现的 CXK 打篮球游戏 https://cxk.ssrr.one/`
 
 ### 😄 共享资源
 ***
